@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -36,6 +36,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`f248c1b`](https://github.com/stdlib-js/stdlib/commit/f248c1b0d931b4bae586f47d1d84151efc14ded9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/poisson/variance` [(#17035)](https://github.com/stdlib-js/stdlib/pull/17035) _(by Chirag Anand)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`8484af7`](https://github.com/stdlib-js/stdlib/commit/8484af71004df2ecfb138ac5fa793419e1af75be) - **docs:** add missing section separator [(#15980)](https://github.com/stdlib-js/stdlib/pull/15980) _(by Philipp Burckhardt)_
 -   [`e2dd9ec`](https://github.com/stdlib-js/stdlib/commit/e2dd9ec9ae82431ef4d3e9e355e2e5ac4fd91687) - **feat:** add C implementation for `stats/base/dists/poisson/quantile` [(#14731)](https://github.com/stdlib-js/stdlib/pull/14731) _(by Philipp Burckhardt, Karan Anand)_
@@ -70,9 +71,10 @@ A total of 4 issues were closed in this release:
 
 ### Contributors
 
-A total of 10 people contributed to this release. Thank you to the following contributors:
+A total of 11 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Chirag Anand
 -   Kamal Singh Rautela
 -   Karan Anand
 -   Neeraj Pathak
